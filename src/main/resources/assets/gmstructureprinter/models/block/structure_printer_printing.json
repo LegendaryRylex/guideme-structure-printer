@@ -1,0 +1,7 @@
+{
+  "parent": "gmstructureprinter:block/structure_printer",
+  "textures": {
+    "front": "gmstructureprinter:block/structure_printer_front_printing",
+    "page": "gmstructureprinter:block/structure_printer_page_printing"
+  }
+}

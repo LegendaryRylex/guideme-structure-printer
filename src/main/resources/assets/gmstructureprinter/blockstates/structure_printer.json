@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,printing=false": {
+      "model": "gmstructureprinter:block/structure_printer"
+    },
+    "facing=east,printing=false": {
+      "model": "gmstructureprinter:block/structure_printer",
+      "y": 90
+    },
+    "facing=south,printing=false": {
+      "model": "gmstructureprinter:block/structure_printer",
+      "y": 180
+    },
+    "facing=west,printing=false": {
+      "model": "gmstructureprinter:block/structure_printer",
+      "y": 270
+    },
+    "facing=north,printing=true": {
+      "model": "gmstructureprinter:block/structure_printer_printing"
+    },
+    "facing=east,printing=true": {
+      "model": "gmstructureprinter:block/structure_printer_printing",
+      "y": 90
+    },
+    "facing=south,printing=true": {
+      "model": "gmstructureprinter:block/structure_printer_printing",
+      "y": 180
+    },
+    "facing=west,printing=true": {
+      "model": "gmstructureprinter:block/structure_printer_printing",
+      "y": 270
+    }
+  }
+}
