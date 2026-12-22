@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IOI",
+    "PHP",
+    "ICI"
+  ],
+  "key": {
+    "I": "#c:storage_blocks/iron",
+    "O": "minecraft:observer",
+    "P": "minecraft:piston",
+    "H": "gmstructureprinter:handheld_structure_printer",
+    "C": "#c:chests/wooden"
+  },
+  "result": {
+    "id": "gmstructureprinter:structure_printer",
+    "count": 1
+  }
+}

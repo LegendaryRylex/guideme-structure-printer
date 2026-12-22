@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "gmstructureprinter:item/handheld_structure_printer"
+  }
+}

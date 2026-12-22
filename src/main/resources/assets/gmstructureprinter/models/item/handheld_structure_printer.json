@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "gmstructureprinter:item/handheld_structure_printer"
+  }
+}
